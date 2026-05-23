@@ -36,10 +36,15 @@ Scored every customer 1–5 on:
 - 💌 Convert **New Customers** with a second-purchase incentive
 
 ## Dashboard Preview
-![Dashboard Overview](dashboard_overview.png)
-![Customer Distribution](customer_distribution.png)
-![Average Spend](avg_spend_by_segment.png)
+## Dashboard Preview
 
+![Dashboard Overview](dashboard_overview.png.jpg)
+
+![Customer Distribution](customer_distribution.png.jpg)
+
+![Average Spend](avg_spend_by_segment.png.jpg)
+
+![Segment Share](segment_share.png.jpg)
 ## Tools Used
 Excel · Pivot Tables · Power Query · RFM Scoring Framework
 
